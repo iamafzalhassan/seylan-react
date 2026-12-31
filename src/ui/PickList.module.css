@@ -1,0 +1,8 @@
+.picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(228px, 1fr)); gap: var(--gap-tile); }
+.pick { position: relative; display: flex; align-items: center; gap: var(--gap-tile); padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: 13px; cursor: pointer; min-width: 0; }
+.pick > div { min-width: 0; }
+.pick input { position: absolute; inset: 0; opacity: 0; cursor: inherit; }
+.pick:hover { border-color: var(--muted); }
+.pick:has(:checked) { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); background: var(--red-wash); }
+.pick:has(:focus-visible) { outline: 2px solid var(--red); outline-offset: 2px; }
+.pick:has(:disabled) { opacity: 0.55; cursor: not-allowed; }

@@ -1,0 +1,1 @@
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(238px, 1fr)); gap: var(--gap-tile); }

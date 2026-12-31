@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Sign In | Seylan Concept Redesign</title>
 <meta name="description" content="A personal design demo of internet banking, not affiliated with Seylan Bank PLC. All people, accounts and amounts are made up.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Seylan Concept Redesign">
@@ -17,71 +16,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Seylan Concept Redesign, a personal design demo of internet banking">
 <meta name="twitter:card" content="summary_large_image">
-<script src="js/shared/early.js"></script>
-<link rel="icon" href="assets/symbol.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/auth.css">
+<script src="/early.js"></script>
+<link rel="icon" href="/assets/symbol.png">
+<link rel="preload" href="/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
-<div class="auth auth-fit">
-  <main class="auth-form">
-    <div class="auth-top">
-      <span data-logo></span>
-      <button class="icon-btn" type="button" data-theme-toggle data-icon="moon" aria-label="Switch between light and dark"></button>
-    </div>
-    <div class="auth-body">
-      <section id="step-password">
-        <h1>Sign in</h1>
-        <p>This is a demo. The details are made up and locked, so just select Continue.</p>
-      </section>
-      <section id="step-question" hidden>
-        <h1>One more check</h1>
-        <p>Answer your security question to finish signing in.</p>
-      </section>
-      <form id="password-form" novalidate autocomplete="off">
-        <div class="field">
-          <label for="user">User name</label>
-          <input class="input" id="user" name="user" value="demo-user" readonly autocomplete="off">
-        </div>
-        <div class="field">
-          <div class="row"><label class="label" for="password">Password</label><a class="link small" href="pages/recover.html">Forgot password?</a></div>
-          <div class="with-button">
-            <input class="input" id="password" name="password" type="password" value="Demo-1234" readonly autocomplete="off">
-            <button class="icon-btn" type="button" data-reveal="password" data-icon="eye" aria-label="Show password"></button>
-          </div>
-        </div>
-        <button class="btn btn-primary btn-wide" type="submit">Continue</button>
-        <p class="small muted">New to internet banking? <a class="link" href="pages/register.html">Register</a></p>
-      </form>
-      <form id="question-form" novalidate autocomplete="off" hidden>
-        <div class="field">
-          <label for="answer">What is your pet’s name?</label>
-          <input class="input" id="answer" name="answer" value="Demo pet" readonly autocomplete="off">
-        </div>
-        <button class="btn btn-primary btn-wide" type="submit">Sign in</button>
-        <button class="btn btn-wide" type="button" id="back">Back</button>
-      </form>
-      <button class="notice" type="button" data-info="details"><span data-icon="info"></span>Have your details changed?<span data-icon="chevron"></span></button>
-      <p class="small muted app-line"><span data-icon="phone"></span><span>Prefer your phone? Search “Seylan” in Google Play or the App Store for the bank’s own app.</span></p>
-    </div>
-    <footer class="auth-foot">
-      <span>Concept redesign, not affiliated with Seylan Bank PLC.</span>
-      <nav aria-label="About this site"><button type="button" data-info="about">About</button><button type="button" data-info="contact">Contact</button><button type="button" data-info="terms">Terms</button></nav>
-    </footer>
-  </main>
-  <aside class="auth-art mesh" aria-label="Security advice">
-    <svg data-ribbon></svg>
-    <h2>We’ll never ask for your password or PIN.</h2>
-    <p>Not by email, SMS, phone or social media. If a message asks for your account number, NIC or password, don’t reply and don’t open its links.</p>
-    <a class="call" href="tel:+94112008888"><span data-icon="phone"></span>Report it on 011 2 00 88 88</a>
-  </aside>
-</div>
-<script src="js/shared/core.js"></script>
-<script src="js/shared/loader.js"></script>
-<script src="js/lang/lang.js"></script>
-<script src="js/pages/login.js"></script>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
 </body>
 </html>

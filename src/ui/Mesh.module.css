@@ -1,0 +1,8 @@
+.mesh { position: relative; isolation: isolate; overflow: hidden; color: #fff; background: #8e0c13; }
+.mesh::before { content: ""; position: absolute; inset: -22%; z-index: -2; filter: blur(26px); background: radial-gradient(46% 52% at 82% 12%, #ffc27a 0 18%, transparent 72%), radial-gradient(52% 58% at 38% 14%, #ff7a4d 0 12%, transparent 74%), radial-gradient(60% 60% at 8% 46%, #e31e26 0 22%, transparent 76%), radial-gradient(60% 60% at 88% 78%, #b20f2c 0 26%, transparent 78%), linear-gradient(180deg, #e31e26, #5f060b); }
+.rose::before { background: radial-gradient(50% 50% at 84% 10%, #f6c9dd 0 16%, transparent 74%), radial-gradient(56% 56% at 40% 8%, #ee5f86 0 14%, transparent 76%), radial-gradient(60% 64% at 6% 54%, #a50f3a 0 26%, transparent 78%), linear-gradient(180deg, #c5173f, #4b0720); }
+.dusk::before { background: radial-gradient(50% 52% at 86% 8%, #bcd0f5 0 14%, transparent 74%), radial-gradient(54% 58% at 46% 6%, #7a86c9 0 12%, transparent 76%), radial-gradient(58% 62% at 4% 58%, #8a1230 0 26%, transparent 80%), linear-gradient(180deg, #4b4f8f, #2b0a18); }
+.ink::before { background: radial-gradient(44% 48% at 86% 6%, #e31e26 0 10%, transparent 76%), radial-gradient(60% 60% at 10% 90%, #3a3e49 0 14%, transparent 80%), linear-gradient(180deg, #2a2d35, #101115); }
+.mesh .ribbon { position: absolute; z-index: -1; pointer-events: none; fill: none; stroke: #fff; opacity: 0.3; }
+.swatch { width: 38px; height: 28px; border-radius: 7px; flex: none; }
+.swatch::before { filter: blur(5px); }

@@ -1,0 +1,4 @@
+.meter { height: 8px; border-radius: 4px; background: var(--red-wash); overflow: hidden; margin: var(--gap-tile) 0 var(--gap-tight); }
+.meter:last-child { margin-bottom: 0; }
+.meter i { display: block; height: 100%; border-radius: 0 4px 4px 0; background: var(--red); }
+.meter + :global(.small) { margin-top: 0; }

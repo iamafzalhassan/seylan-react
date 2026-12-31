@@ -1,0 +1,6 @@
+.check { display: flex; gap: var(--gap-tile); align-items: center; cursor: pointer; min-height: 30px; }
+.box { appearance: none; display: grid; place-items: center; flex: none; width: 22px; height: 22px; cursor: pointer; border: 1.5px solid color-mix(in srgb, var(--muted) 75%, transparent); border-radius: 7px; background: var(--panel); transition: background 0.12s, border-color 0.12s; }
+.box::before { content: ""; width: 16px; height: 16px; background: #fff; scale: 0; transition: scale 0.12s; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.500 4.500 4.500L19 7.500'/%3E%3C/svg%3E") center / contain no-repeat; }
+.box:hover { border-color: var(--red); }
+.box:checked { border-color: var(--red-solid); background: var(--red-solid); }
+.box:checked::before { scale: 1; }

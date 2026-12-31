@@ -1,0 +1,24 @@
+.wrap { overflow-x: auto; margin-inline: calc(var(--pad) * -1); margin-bottom: -10px; padding: 0 var(--pad) 10px; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { text-align: left; font-size: 13px; font-weight: 500; color: var(--muted); padding: 0 14px 8px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.table td { padding: 12px 14px 12px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.table tr:last-child td { padding-bottom: 0; border-bottom: 0; }
+.table .number { text-align: right; padding-right: 0; white-space: nowrap; }
+.label { display: none; }
+@media (max-width: 620px) {
+  .wrap { margin-inline: 0; margin-bottom: 0; padding: 0; overflow: visible; }
+  .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table tbody { display: block; }
+  .table tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .table tbody tr:first-child { padding-top: 0; }
+  .table tbody tr:last-child { padding-bottom: 0; border: 0; }
+  .table td { border: 0; padding: 0; }
+  .table .number { grid-column: 2; grid-row: 1; }
+  .table .number ~ .number { grid-column: 1 / -1; grid-row: auto; text-align: left; font-size: 13.5px; color: var(--muted); }
+  .table td:nth-child(odd):not(:first-child, .number) { text-align: right; }
+  .table td:not(:first-child, .number) { font-size: 13.5px; color: var(--muted); }
+  .table td:is(:has(> div), :has(> .label)):not(.number) { grid-column: 1 / -1; text-align: left; }
+  .table td:has(> div):not(.number) { margin-top: var(--gap-tight); }
+  .label { display: inline; font-size: 13px; font-weight: 400; color: var(--muted); }
+}
+.table td:not(.number), .table .number ~ .number { --cents: 1; }

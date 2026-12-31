@@ -1,0 +1,3 @@
+.glass { border: 1px solid var(--glass-rim); background: var(--glass); backdrop-filter: blur(26px) saturate(1.7); box-shadow: inset 0 1px 0 var(--glass-shine), var(--glass-shadow); --muted: #4f5461; }
+.deep { composes: glass; background: var(--glass-deep); }
+:global([data-theme="dark"]) .glass { --muted: #c0c4ce; }

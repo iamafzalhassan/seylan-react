@@ -1,0 +1,2 @@
+.waiting { display: flex; align-items: center; gap: var(--gap-tile); padding: var(--pad-tile); border-radius: 13px; background: var(--sunken); }
+.waiting > svg { fill: var(--muted); }

@@ -1,0 +1,6 @@
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-panel); padding: var(--pad); min-width: 0; }
+@media print { .panel { border: 0; padding: 0; } }
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--gap-tile); }
+.head h2 + p { margin-top: 4px; }
+.panel > h2 + p { margin-top: var(--gap-tight); }
+.panel > h2 + p:global(.small) { margin-top: 4px; }

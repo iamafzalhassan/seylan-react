@@ -1,0 +1,2 @@
+.cents { opacity: var(--cents, 0.66); }
+:is(:global(.muted), :global(.small)) .cents { opacity: 1; }

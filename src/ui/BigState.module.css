@@ -1,0 +1,8 @@
+.state { display: grid; justify-items: center; gap: var(--gap-tight); text-align: center; }
+.state h2 { font-size: 24px; }
+.state p { max-width: 44ch; }
+.state button { margin-top: calc(var(--gap-row) - var(--gap-tight)); }
+.mark { margin-bottom: var(--gap-tight); display: grid; place-items: center; width: 68px; height: 68px; border-radius: 50%; font-size: 22px; font-weight: 600; background: var(--sunken); color: var(--ink); }
+.good { background: var(--good-wash); color: var(--good); }
+.bad { background: var(--red-wash); color: var(--red-text); }
+.person { border: 1px solid var(--line); }

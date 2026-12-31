@@ -1,0 +1,9 @@
+.finder { display: grid; justify-items: center; gap: var(--gap-tile); padding: var(--pad-tile); border-radius: 16px; background: var(--sunken); text-align: center; }
+.code { position: relative; display: grid; place-items: center; width: 190px; height: 190px; border-radius: 22px; overflow: hidden; color: var(--muted); border: 2px dashed var(--line-strong); }
+.code > svg[role] { width: 100%; height: 100%; }
+.read .code { border: 2px solid var(--good); }
+.read p { font-weight: 500; }
+.code::after { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: var(--red); box-shadow: 0 0 18px 4px color-mix(in srgb, var(--red) 55%, transparent); opacity: 0; }
+.read .code::after { animation: scan 0.7s ease-in-out; }
+@keyframes scan { 0% { top: 0; opacity: 1; } 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .read .code::after { animation: none; } }

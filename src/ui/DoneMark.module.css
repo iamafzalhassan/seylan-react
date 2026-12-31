@@ -1,0 +1,3 @@
+.done { display: grid; justify-items: start; gap: var(--gap-tight); }
+.done h2 { font-size: 24px; }
+.mark { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: var(--gap-tight); border-radius: 50%; background: var(--good-wash); color: var(--good); }

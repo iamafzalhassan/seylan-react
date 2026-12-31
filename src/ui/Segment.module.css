@@ -1,0 +1,17 @@
+.segment { justify-self: start; display: inline-flex; max-width: 100%; gap: 3px; padding: 4px; border-radius: 13px; background: var(--track); }
+.segment label { position: relative; display: grid; place-items: center; min-height: 36px; padding: 0 14px; border-radius: 9px; font-size: 14px; font-weight: 500; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.segment input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.segment label:hover { color: var(--ink); }
+.segment label:has(:checked) { background: var(--thumb); color: var(--ink); box-shadow: var(--thumb-shadow); }
+.segment label:has(:focus-visible) { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 620px) {
+  .segment { overflow-x: auto; scrollbar-width: none; }
+  .segment label { padding: 0 10px; }
+}
+.segment button { min-height: 36px; padding: 0 14px; border-radius: 9px; font-size: 14px; font-weight: 500; color: var(--muted); white-space: nowrap; text-align: center; }
+.segment button:hover { color: var(--ink); }
+.segment button[aria-pressed="true"] { background: var(--thumb); color: var(--ink); box-shadow: var(--thumb-shadow); }
+@media (max-width: 620px) {
+  .segment button { padding: 0 10px; }
+  .wrapped { flex-wrap: wrap; }
+}

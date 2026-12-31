@@ -1,0 +1,8 @@
+.app { display: flex; gap: 10px; }
+.app svg { flex: none; }
+.notice { width: 100%; min-height: 46px; padding: 0 15px; border: 1px solid var(--line); border-radius: 12px; font-size: 14px; font-weight: 500; text-align: left; display: flex; gap: 10px; align-items: center; }
+.notice:hover { border-color: var(--line-strong); }
+.notice svg:last-child { margin-left: auto; color: var(--muted); rotate: -90deg; }
+.form > button + p { margin-top: calc(var(--gap) - var(--gap-row)); }
+.form > button + button { margin-top: calc(var(--gap-tight) - var(--gap-row)); }
+@media (max-height: 700px) { .app { display: none; } .notice { min-height: 42px; } }

@@ -1,0 +1,2 @@
+.proof { grid-column: 1 / -1; }
+.proof [role="radiogroup"] { justify-self: start; }

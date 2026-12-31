@@ -1,0 +1,5 @@
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--gap-tile); }
+.stat { padding: var(--pad-tile); border-radius: 13px; background: var(--sunken); min-width: 0; }
+.stat dd:not(:global(.small)) { font-size: 20px; font-weight: 600; letter-spacing: -0.025em; }
+.raised .stat { background: var(--panel); }
+.stats + :global(.small) { margin-top: var(--gap-tight); }

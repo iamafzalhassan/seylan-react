@@ -1,0 +1,14 @@
+.chart { position: relative; }
+.chart svg { width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+.chart text { font-size: 12px; fill: var(--muted); font-family: var(--font); }
+.chart path { fill: none; stroke-width: 2; stroke-linecap: round; }
+.chart circle { stroke: var(--panel); stroke-width: 2; }
+.in { stroke: var(--blue); }
+.out { stroke: var(--red); }
+.dotIn { fill: var(--blue); }
+.dotOut { fill: var(--red); }
+.grid { stroke: var(--line); }
+.cross { stroke: var(--line-strong); }
+.tip { composes: glass from "../../ui/glass.module.css"; position: absolute; pointer-events: none; min-width: 178px; padding: 11px 13px; border-radius: 11px; font-size: 13px; display: grid; gap: 5px; }
+.tip div { display: flex; align-items: center; gap: 8px; }
+.tip b { margin-left: auto; font-weight: 600; }

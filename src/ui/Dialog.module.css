@@ -1,0 +1,8 @@
+.dialog { composes: deep from "./glass.module.css"; overscroll-behavior: contain; margin: auto; border-radius: 22px; padding: var(--pad); width: min(520px, calc(100vw - 28px)); max-height: calc(100dvh - 40px); color: var(--ink); }
+.dialog::backdrop { background: rgb(17 18 22 / 0.34); backdrop-filter: blur(5px); }
+.dialog[open] { animation: float-in 0.18s ease-out; }
+@keyframes float-in { from { opacity: 0; transform: translateY(8px) scale(0.985); } }
+.dialog::-webkit-scrollbar-track { margin-block: 20px; }
+.receipt { width: min(470px, calc(100vw - 28px)); }
+.description { margin-top: var(--gap-tight); color: var(--muted); }
+.body { margin-top: var(--gap); }

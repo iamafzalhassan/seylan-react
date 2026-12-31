@@ -1,0 +1,9 @@
+.row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--gap); }
+.legend { display: flex; gap: var(--gap); font-size: 13.5px; align-items: center; }
+.legend span { display: inline-flex; align-items: center; gap: var(--gap-tight); }
+.figures { font-size: 13.5px; }
+.figures summary { display: flex; align-items: center; gap: var(--gap-tight); list-style: none; cursor: pointer; color: var(--muted); width: fit-content; }
+.figures[open] summary { margin-bottom: var(--gap); }
+.figures summary::-webkit-details-marker { display: none; }
+.figures summary svg { transition: rotate 0.18s; }
+.figures[open] summary svg { rotate: 180deg; }

@@ -1,0 +1,6 @@
+.field { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap-tight); align-content: start; min-width: 0; }
+.field > label, .label { font-weight: 500; font-size: 14px; }
+.error { margin-top: -4px; font-size: 13px; line-height: 17px; color: var(--red-text); font-weight: 500; }
+.field:has(> .error:not(:empty)) { margin-bottom: -21px; }
+.error:empty { display: none; }
+.hint { font-size: 13px; color: var(--muted); }

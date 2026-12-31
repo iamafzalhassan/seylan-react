@@ -1,0 +1,6 @@
+.menu { composes: deep from "../ui/glass.module.css"; position: fixed; inset: auto; width: 180px; margin: 0; padding: 8px; border-radius: 15px; color: var(--ink); }
+.choice { display: block; width: 100%; min-height: 44px; padding: 0 12px; border-radius: 9px; text-align: left; font-weight: 500; }
+.choice:hover { background: var(--glass-hover); }
+.choice[aria-pressed="true"] { background: var(--red-wash); color: var(--red-text); }
+.row .choice { flex: 1; min-height: 0; padding: 10px 4px; text-align: center; font-size: 14px; }
+@media (max-width: 620px) { header > .open { display: none; } }

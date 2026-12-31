@@ -1,0 +1,8 @@
+.profile { position: relative; margin-left: 6px; }
+.profile > button { border-radius: 50%; }
+.menu { composes: deep from "../ui/glass.module.css"; position: absolute; right: 0; top: 52px; width: 270px; padding: 8px; border-radius: 16px; }
+.menu > div { padding: 10px 12px 12px; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
+.menu a { display: block; width: 100%; padding: 10px 12px; border-radius: 9px; text-decoration: none; }
+.menu a:hover { background: var(--glass-hover); }
+.menu .languages { display: none; gap: 4px; padding: 6px 0; margin: 6px 0; border-block: 1px solid var(--glass-rim); }
+@media (max-width: 620px) { .menu .languages { display: flex; } }

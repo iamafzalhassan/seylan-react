@@ -1,0 +1,3 @@
+.unread p:first-child:not(:global(.truncate))::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--red); margin-right: 8px; vertical-align: 1px; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.dates { margin-bottom: var(--gap-row); }

@@ -1,0 +1,2 @@
+.lists { margin-top: var(--gap-row); }
+.lists > div { row-gap: var(--gap-row); }

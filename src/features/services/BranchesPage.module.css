@@ -1,0 +1,11 @@
+.places { max-height: 560px; overflow-y: auto; margin: calc(var(--gap-row) - 10px) -12px -10px -10px; padding-right: 12px; }
+.places .place { padding: 10px; border: 0; border-radius: 11px; }
+.place:hover { background: var(--sunken); }
+.place[aria-pressed="true"] { background: var(--red-wash); }
+.place:focus-visible { outline-offset: -2px; }
+.island { display: block; width: 100%; max-height: 440px; }
+.land { fill: var(--sunken); stroke: var(--line-strong); stroke-width: 1.5; }
+.pin { fill: var(--red); stroke: var(--panel); stroke-width: 2.5; cursor: pointer; opacity: 0.75; }
+.pin:hover { opacity: 1; }
+.open { fill: var(--red-deep); opacity: 1; }
+.kind { margin-top: var(--gap-tight); color: var(--muted); }

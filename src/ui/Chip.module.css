@@ -1,0 +1,2 @@
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 99px; font-size: 13px; font-weight: 500; background: var(--good-wash); color: var(--good); white-space: nowrap; }
+.waiting { background: var(--blue-wash); color: var(--ink); }

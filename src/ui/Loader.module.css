@@ -1,0 +1,2 @@
+.loader { width: 20px; height: 20px; flex: none; fill: currentColor; animation: tick 1s steps(8) infinite; }
+@keyframes tick { to { transform: rotate(1turn); } }

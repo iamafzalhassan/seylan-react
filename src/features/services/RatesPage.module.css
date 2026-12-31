@@ -1,0 +1,2 @@
+.result { margin-top: var(--gap-row); }
+.result p:first-child { font-size: 13px; }

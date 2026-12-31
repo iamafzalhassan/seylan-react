@@ -1,0 +1,6 @@
+.plastic { border-radius: 20px; aspect-ratio: 1.586; max-width: 400px; padding: var(--pad); display: flex; flex-direction: column; justify-content: space-between; }
+.plastic > svg { top: -10%; right: 2%; height: 120%; width: auto; }
+.off { filter: grayscale(1) brightness(0.8); }
+.row { display: flex; justify-content: space-between; align-items: flex-end; }
+.number { font-size: 21px; letter-spacing: 0.06em; }
+@media (max-width: 620px) { .number { font-size: 18px; } }

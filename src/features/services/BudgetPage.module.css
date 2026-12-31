@@ -1,0 +1,5 @@
+.rows > * { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.rows > :first-child { padding-top: 0; }
+.rows > :last-child { padding-bottom: 0; border: 0; }
+.over { color: var(--red-text); }
+.kinds { display: flex; flex-wrap: wrap; gap: var(--gap-tight); }

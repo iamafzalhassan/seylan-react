@@ -1,1 +1,0 @@
-stepForm($("#register-form"), (value) => ({ user: value("user") ? "" : "Choose a user name.", fresh: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/.test($("#fresh").value) ? "" : "Use 8 or more characters, with a capital, a small letter and a number.", agree: $("[name=agree]").checked ? "" : "Accept the terms to continue." }));

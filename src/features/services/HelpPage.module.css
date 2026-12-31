@@ -1,0 +1,9 @@
+.questions details { border-bottom: 1px solid var(--line); }
+.questions details:first-of-type { margin-top: calc(var(--gap) - 14px); }
+.questions details:last-child { margin-bottom: -14px; border: 0; }
+.questions summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 14px 0; font-weight: 500; list-style: none; cursor: pointer; }
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary svg { flex: none; color: var(--muted); transition: rotate 0.18s; }
+.questions [open] summary svg { rotate: 180deg; }
+.questions p { padding-bottom: 14px; color: var(--muted); max-width: 70ch; }
+.questions details + details { margin-top: 0; }

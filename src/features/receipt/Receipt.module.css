@@ -1,0 +1,2 @@
+.paper { max-height: calc(100dvh - 240px); overflow-y: auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; overscroll-behavior: contain; }
+.paper canvas { display: block; width: 100%; height: auto; }

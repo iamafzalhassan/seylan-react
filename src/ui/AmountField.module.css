@@ -1,0 +1,5 @@
+.amount { display: flex; align-items: center; border: 1px solid var(--line-strong); border-radius: 14px; padding: 0 18px; background: var(--panel); }
+.amount:focus-within { border-color: var(--red); box-shadow: 0 0 0 3px color-mix(in srgb, var(--red) 18%, transparent); }
+.amount span { font-weight: 400; color: var(--muted); font-size: 20px; }
+.amount input { flex: 1; min-width: 0; border: 0; background: none; outline: none; height: 72px; padding-left: 12px; font-size: 34px; font-weight: 600; letter-spacing: -0.035em; }
+.amount input::placeholder { color: var(--muted); opacity: 0.45; }

@@ -1,0 +1,12 @@
+.box { padding: var(--pad-tile); border-radius: 14px; background: var(--sunken); min-width: 0; }
+.box strong { display: block; font-size: 23px; letter-spacing: -0.03em; font-weight: 600; margin: 2px 0 var(--gap-tile); }
+.bar { display: flex; gap: 2px; height: 30px; margin-bottom: var(--gap-tile); }
+.bar i { min-width: 4px; }
+.bar i:first-child { border-radius: 5px 0 0 5px; }
+.bar i:last-child { border-radius: 0 5px 5px 0; }
+.bar i:only-child { border-radius: 5px; }
+.list { display: grid; gap: var(--gap-tight); font-size: 13.5px; }
+.list li { display: flex; align-items: center; gap: 8px; }
+.list b { margin-left: auto; font-weight: 500; white-space: nowrap; }
+.key { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+.note { margin-top: var(--gap-tile); }

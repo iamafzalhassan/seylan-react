@@ -1,0 +1,13 @@
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--gap); min-height: 44px; margin-bottom: var(--gap-head); }
+@media (max-width: 620px) {
+  .head { min-height: 30px; }
+  .head h1 { min-height: 30px; margin-bottom: var(--gap); }
+  :is(:lang(si), :lang(ta)) .head h1 { font-size: 21px; }
+}
+.actions { display: flex; flex-wrap: wrap; gap: var(--gap-tight); }
+@media (max-width: 620px) {
+  .actions { width: 100%; }
+  .actions > :is(a, button) { flex: 1 1 max-content; padding: 0 12px; }
+}
+@media print { .actions { display: none; } }
+.head p { margin-top: var(--gap-tight); color: var(--muted); }

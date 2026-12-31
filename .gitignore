@@ -1,4 +1,10 @@
-.idea/
 .firebase/
-*.log
+.idea/
+coverage/
+dist/
 node_modules/
+playwright-report/
+storybook-static/
+test-results/
+*.log
+*.tsbuildinfo

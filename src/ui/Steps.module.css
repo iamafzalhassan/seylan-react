@@ -1,0 +1,10 @@
+.steps { display: flex; gap: var(--gap-tight); align-items: center; margin-bottom: var(--gap-row); font-size: 14px; font-weight: 500; color: var(--muted); }
+.steps li { display: flex; align-items: center; gap: 8px; }
+.steps li + li::before { content: ""; width: 26px; height: 1px; background: var(--line-strong); }
+.steps i { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--line-strong); font-style: normal; font-size: 13px; }
+.steps [aria-current="step"] { color: var(--ink); }
+.steps [aria-current="step"] i, .steps .past i { background: var(--red-solid); border-color: var(--red-solid); color: #fff; }
+@media (max-width: 620px) {
+  .steps { flex-wrap: wrap; gap: 8px 10px; }
+  .steps li + li::before { width: 14px; }
+}

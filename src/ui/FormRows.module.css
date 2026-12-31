@@ -1,0 +1,2 @@
+.rows { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap-row) var(--gap); }
+.rows > :is(div, span, label) { margin-top: 0; }

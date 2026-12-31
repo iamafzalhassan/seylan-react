@@ -1,0 +1,10 @@
+.story { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; width: min(520px, 100%); min-height: 520px; margin: 0 auto; padding: var(--pad); border-radius: 24px; }
+.story > svg { top: -10%; right: -4%; height: 120%; width: auto; }
+.dots { display: flex; gap: 5px; }
+.dots i { flex: 1; height: 4px; border-radius: 2px; background: rgb(255 255 255 / 0.35); }
+.dots .on { background: #fff; }
+.text { display: grid; gap: var(--gap-tight); }
+.text h2 { font-size: clamp(32px, 8vw, 46px); overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--gap-tight); }
+.actions button { flex: 1; border-color: rgb(255 255 255 / 0.35); background: rgb(255 255 255 / 0.16); color: #fff; }
+.actions button:disabled { opacity: 0.5; }

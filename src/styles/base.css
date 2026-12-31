@@ -1,0 +1,42 @@
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: var(--font); font-size: 15px; line-height: 1.5; color: var(--ink); background: var(--canvas); font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; }
+[hidden] { display: none !important; }
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 28px; }
+h2 { font-size: 18px; }
+h3, h2.minor { font-size: 15px; letter-spacing: -0.01em; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; text-align: inherit; }
+ul, ol { list-style: none; padding: 0; }
+svg { display: block; flex: none; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+fieldset { min-width: 0; padding: 0; border: 0; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.right { text-align: right; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hide-money .money { filter: blur(9px); user-select: none; }
+:where(.stack > * + *) { margin-top: var(--gap); }
+html { scrollbar-gutter: stable; }
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar { width: 12px; height: 12px; }
+  ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+  ::-webkit-scrollbar-button { display: none; }
+  ::-webkit-scrollbar-thumb { min-height: 48px; border: 4px solid transparent; border-radius: 99px; background: var(--line-strong) content-box; }
+  ::-webkit-scrollbar-thumb:hover { border-width: 3px; background-color: var(--muted); }
+}
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+}
+html:has(dialog[open]) { scrollbar-gutter: auto; }
+input:-webkit-autofill { -webkit-text-fill-color: var(--ink); caret-color: var(--ink); box-shadow: inset 0 0 0 99px var(--panel); }
+:is(:lang(si), :lang(ta)) :is(h1, h2, h3, p, a, button, span, strong, dt, dd, label, li, th, td, legend, summary) { letter-spacing: 0; }
+:is(:lang(si), :lang(ta)) :is(h1, h2, h3) { line-height: 1.4; }
+@media (max-width: 620px) { h1 { font-size: 25px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

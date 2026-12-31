@@ -1,0 +1,15 @@
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--gap-tight); }
+.between { display: flex; justify-content: space-between; align-items: center; gap: var(--gap-tile); }
+.halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); align-items: start; }
+.narrow { max-width: 760px; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-row) var(--gap); }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: var(--gap); align-items: start; }
+.stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); }
+@media (max-width: 1180px) { .split { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .halves { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 620px) {
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .actions > :is(a, button) { flex: 1 1 max-content; }
+  .between:has(> .actions) { flex-wrap: wrap; }
+  .between > .actions { flex: none; }
+}

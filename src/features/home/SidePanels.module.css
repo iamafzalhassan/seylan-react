@@ -1,0 +1,10 @@
+.people { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-block: calc(var(--gap) - 10px) -10px; }
+.person { display: grid; justify-items: center; gap: 7px; padding: 10px 2px; border-radius: 12px; font-size: 13px; text-align: center; text-decoration: none; overflow-wrap: anywhere; }
+.person:hover { background: var(--sunken); }
+.left { font-size: 21px; font-weight: 600; letter-spacing: -0.025em; }
+.news { display: block; text-decoration: none; }
+.news svg { color: var(--muted); rotate: -90deg; }
+.news:hover p:first-child { color: var(--red-text); }
+.news + .news { border-top: 1px solid var(--line); }
+.news:first-child > div { padding-top: 0; }
+.news:last-child > div { padding-bottom: 0; }

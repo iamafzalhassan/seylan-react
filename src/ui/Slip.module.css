@@ -1,0 +1,7 @@
+.slip { position: sticky; top: 84px; background: var(--panel); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.top { padding: var(--pad); min-height: 172px; display: flex; flex-direction: column; justify-content: space-between; }
+.top > svg { top: -14%; right: -4%; height: 130%; width: auto; }
+.amount { font-size: 32px; font-weight: 600; letter-spacing: -0.04em; overflow-wrap: anywhere; line-height: 1.15; }
+.body { padding: var(--pad); }
+.foot { padding: calc(var(--gap-row) - var(--pad)) var(--pad) var(--pad); }
+@media (max-width: 1180px) { .slip { position: static; } }

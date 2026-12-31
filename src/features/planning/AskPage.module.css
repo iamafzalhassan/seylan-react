@@ -1,0 +1,6 @@
+.chat { display: grid; align-content: start; gap: var(--gap-tight); height: 300px; overflow-y: auto; }
+.bubble { justify-self: start; max-width: 85%; padding: 11px 15px; border-radius: 16px 16px 16px 5px; background: var(--sunken); overflow-wrap: anywhere; }
+.mine { justify-self: end; border-radius: 16px 16px 5px 16px; background: var(--red-deep); color: #fff; }
+.form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--gap-tight); }
+.quick { display: flex; flex-wrap: wrap; gap: var(--gap-tight); }
+@media (max-width: 620px) { .chat { height: 210px; } }
