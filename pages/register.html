@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Register | Seylan Concept Redesign</title>
+<meta name="description" content="A personal design demo of internet banking, not affiliated with Seylan Bank PLC. All people, accounts and amounts are made up.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Seylan Concept Redesign">
+<meta property="og:title" content="Register | Seylan Concept Redesign">
+<meta property="og:description" content="A personal design demo of internet banking, not affiliated with Seylan Bank PLC. All people, accounts and amounts are made up.">
+<meta property="og:url" content="https://seylan-ed454.web.app/pages/register.html">
+<meta property="og:image" content="https://seylan-ed454.web.app/assets/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Seylan Concept Redesign, a personal design demo of internet banking">
+<meta name="twitter:card" content="summary_large_image">
+<script src="../js/shared/early.js"></script>
+<link rel="icon" href="../assets/symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/auth.css">
+</head>
+<body>
+<div class="auth auth-fit">
+  <main class="auth-form">
+    <div class="auth-top">
+      <a href="../index.html" data-logo aria-label="Back to sign in"></a>
+      <button class="icon-btn" type="button" data-theme-toggle data-icon="moon" aria-label="Switch between light and dark"></button>
+    </div>
+    <div class="auth-body auth-wide">
+      <div id="intro">
+        <h1>Register for internet banking</h1>
+        <p>You need an account with us already. This is a demo, so the details are made up and locked.</p>
+        <p class="small muted" id="count" aria-live="polite"></p>
+      </div>
+      <form id="register-form" novalidate autocomplete="off">
+        <div class="pair" data-part>
+          <div class="field">
+            <label for="user">Choose a user name</label>
+            <input class="input" id="user" name="user" value="demo-user" readonly>
+            <span class="error" data-error="user" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" value="demo@example.com" readonly>
+            <span class="error" data-error="email" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="mobile">Mobile number</label>
+            <input class="input" id="mobile" name="mobile" type="tel" value="+94000000000" readonly aria-describedby="mobile-hint">
+            <span class="hint" id="mobile-hint">For example, +94771234128</span>
+            <span class="error" data-error="mobile" role="alert"></span>
+          </div>
+        </div>
+        <div class="pair" data-part hidden>
+          <div class="field">
+            <label for="kind">Account type</label>
+            <select class="input" id="kind" name="kind"><option>Savings account</option><option>Current account</option><option>Credit card</option></select>
+          </div>
+          <div class="field">
+            <label for="account">Account number</label>
+            <input class="input" id="account" name="account" value="000000000000" readonly>
+            <span class="error" data-error="account" role="alert"></span>
+          </div>
+          <div class="field full">
+            <span class="label" id="proof-label">Confirm your identity with</span>
+            <div class="segment" role="radiogroup" aria-labelledby="proof-label" style="justify-self:start">
+              <label><input type="radio" name="proof" value="NIC number" checked>NIC</label>
+              <label><input type="radio" name="proof" value="Passport number">Passport</label>
+            </div>
+            <input class="input" id="identity" name="identity" aria-label="NIC number" value="000000000000" readonly>
+            <span class="error" data-error="identity" role="alert"></span>
+          </div>
+        </div>
+        <div class="pair" data-part hidden>
+          <div class="field full">
+            <label for="fresh">Choose a password</label>
+            <div class="with-button">
+              <input class="input" id="fresh" name="fresh" type="password" value="Demo-1234" readonly autocomplete="off" aria-describedby="fresh-hint">
+              <button class="icon-btn" type="button" data-reveal="fresh" data-icon="eye" aria-label="Show password"></button>
+            </div>
+            <span class="hint" id="fresh-hint">8 or more characters, with a capital, a small letter and a number</span>
+            <span class="error" data-error="fresh" role="alert"></span>
+          </div>
+          <div class="field full">
+            <label class="check"><input type="checkbox" name="agree">I accept the terms and conditions</label>
+            <span class="error" data-error="agree" role="alert"></span>
+          </div>
+        </div>
+        <div class="step-actions">
+          <button class="btn btn-primary" type="submit" data-next="Register">Continue</button>
+          <a class="btn" href="../index.html" data-leave>Back to sign in</a>
+          <button class="btn" type="button" data-back hidden>Back</button>
+        </div>
+      </form>
+      <section id="finished" hidden>
+        <span class="done-mark" data-icon="check" data-size="28"></span>
+        <h1 style="margin-top:20px" tabindex="-1">You’re registered</h1>
+        <p>In the real service, the bank would confirm your details before turning on access. Nothing was sent or saved from this demo.</p>
+        <a class="btn btn-primary" style="margin-top:24px" href="../index.html">Back to sign in</a>
+      </section>
+    </div>
+    <footer class="auth-foot"><span>Concept redesign, not affiliated with Seylan Bank PLC.</span></footer>
+  </main>
+  <aside class="auth-art mesh mesh-dusk" aria-label="About internet banking">
+    <svg data-ribbon></svg>
+    <h2>Banking that’s open on Poya days too.</h2>
+    <p>Check balances, send money and pay bills whenever you need to. Have your account number and NIC ready to register.</p>
+    <a class="call" href="tel:+94112008888"><span data-icon="phone"></span>Call 011 2 00 88 88</a>
+  </aside>
+</div>
+<script src="../js/shared/core.js"></script>
+<script src="../js/shared/loader.js"></script>
+<script src="../js/lang/lang.js"></script>
+<script src="../js/shared/steps.js"></script>
+<script src="../js/pages/register.js"></script>
+</body>
+</html>
