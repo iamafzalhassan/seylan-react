@@ -1,4 +1,3 @@
 .logo { display: block; height: var(--logo-height, 42px); width: auto; }
-.light { display: none; }
-:global([data-theme="dark"]) .dark { display: none; }
-:global([data-theme="dark"]) .light { display: block; }
+.symbol { fill: var(--logo-red); }
+.letters { fill: var(--logo-ink); }

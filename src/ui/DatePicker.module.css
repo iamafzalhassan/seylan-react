@@ -1,5 +1,5 @@
-.trigger { composes: input from "./Input.module.css"; display: flex; align-items: center; justify-content: space-between; gap: var(--gap-tight); padding-right: 12px; }
-.trigger svg { color: var(--muted); }
+.trigger { composes: input from "./Input.module.css"; display: flex; align-items: center; justify-content: space-between; gap: var(--gap-tight); }
+.trigger svg { margin-right: -2px; color: var(--muted); }
 .trigger:hover { border-color: var(--muted); }
 .trigger[aria-expanded="true"] { border-color: var(--red); box-shadow: 0 0 0 3px color-mix(in srgb, var(--red) 18%, transparent); }
 .trigger[aria-invalid="true"] { border-color: var(--red); }

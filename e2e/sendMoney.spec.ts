@@ -37,6 +37,7 @@ test("chooses a later date with the keyboard", async ({ page }) => {
   const trigger = page.getByRole("button", { name: /^Send on/ });
   await trigger.press("Enter");
   await expect(page.getByRole("dialog", { name: "Send on" })).toBeVisible();
+  await expect(page.getByRole("dialog", { name: "Send on" }).locator("button:focus")).toBeVisible();
   await page.keyboard.press("PageDown");
   await page.keyboard.press("Enter");
   await expect(page.getByRole("dialog", { name: "Send on" })).toBeHidden();

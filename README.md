@@ -1,5 +1,6 @@
 # Seylan concept redesign
 
+[![Check](https://github.com/iamafzalhassan/seylan-react/actions/workflows/check.yml/badge.svg)](https://github.com/iamafzalhassan/seylan-react/actions/workflows/check.yml)
 [![Live demo](https://img.shields.io/badge/demo-seylan--ed454.web.app-E31E26)](https://seylan-ed454.web.app/)
 ![React](https://img.shields.io/badge/React-19.3-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
@@ -33,7 +34,7 @@ This is a concept, not affiliated with Seylan Bank PLC, and no money is real. Th
 - **An in-process bank.** `src/api` is the only folder that stores bank data. It waits like a network would, runs one change at a time from load to save, and checks stored data against a Zod schema before trusting it.
 - **TanStack Query for state.** Screens read one `useBank` query and change it through mutations, so the balance, history and forecast can never disagree.
 - **Forms are described, not repeated.** Most screens give a typed list of fields to `src/features/form`, or to `Flow`, and get the layout, errors, review step, one-time code, result and receipt back.
-- **Lazy routes.** Every page is its own download, and the first load has a limit of 150 KB of JavaScript that fails the check when passed.
+- **Lazy routes.** Every page is its own download, and the first load has a limit of 150 KB of JavaScript that fails the check when passed. The page shell downloads alongside the main script, and the logo shows until the page is ready.
 - **React Compiler for memoisation.** There is no `useMemo`, `useCallback` or `memo` in the source.
 
 ## How the money works
@@ -114,7 +115,7 @@ src/
     ui/                     Shared design-system components and stories
 e2e/                        Browser tests
 lint/                       The project's own ESLint rules
-public/                     Logos, link preview picture, early theme script
+public/                     Symbol, link preview picture, early theme script
 scripts/                    First-load size limit
 ```
 
@@ -137,10 +138,9 @@ scripts/                    First-load size limit
 - **`lint/`**: the project's own ESLint rules.
 - **`e2e/`**: every page in Chrome on desktop and phone, checked for errors and overflow in all three languages, for accessibility with axe in English and Sinhala, and for memory leaks when moving between pages.
 
-Run the unit tests with `npm run test`, or everything, including lint and the size limit, with `npm run check`.
+Run the unit tests with `npm run test`, or everything, including lint and the size limit, with `npm run check`. GitHub Actions runs the same checks on every push to `main` and every pull request.
 
 ## Roadmap
 
 - A review of the Sinhala and Tamil text by native readers
-- GitHub Actions to run every check on each push
 - Accessibility scans in Tamil, alongside English and Sinhala

@@ -1,6 +1,7 @@
 import { createContext, type ReactNode, startTransition, use, useEffect, useState } from "react";
 
 import { addDays, today } from "@/domain/day";
+import { loadNewVersion, needsNewVersion } from "@/lib/newVersion";
 import { readStored, writeStored } from "@/lib/storage";
 
 import { formatDay, formatMonth } from "./dates";
@@ -49,8 +50,10 @@ export function LanguageProvider({ initial, children }: LanguageProviderProps) {
   const dictionary = language === "en" ? null : use(loadDictionary(language));
 
   const change = (next: Language) => {
+    const show = () => startTransition(() => setLanguage(next));
     writeStored(() => localStorage, LANGUAGE_KEY, next);
-    startTransition(() => setLanguage(next));
+    if (next === "en") return show();
+    loadDictionary(next).then(show, (error: unknown) => needsNewVersion(error) ? loadNewVersion() : writeStored(() => localStorage, LANGUAGE_KEY, language));
   };
 
   useEffect(() => {

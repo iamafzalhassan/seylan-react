@@ -1,5 +1,7 @@
 const MAX_DIGITS = 12;
 
+const MONEY = new Intl.NumberFormat("en-LK", { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+
 interface TypedMoney {
   readonly caret: number;
 
@@ -8,7 +10,7 @@ interface TypedMoney {
 
 export const digitsOf = (typed: string): string => typed.replace(/[\s,-]/g, "");
 
-export const formatMoney = (amount: number): string => amount.toLocaleString("en-LK", { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+export const formatMoney = (amount: number): string => MONEY.format(amount);
 
 export function formatTyping(typed: string, caret: number): TypedMoney {
   const text = addCommas(typed);

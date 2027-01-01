@@ -10,8 +10,7 @@
 :global(.simple) .search { visibility: hidden; }
 @media (max-width: 900px) {
   .top { padding-block: 8px; }
-  .top .logo { display: block; margin-right: auto; }
-  .top .logo img { height: 36px; }
+  .top .logo { display: block; margin-right: auto; --logo-height: 36px; }
   .search { width: 44px; margin: 0; padding: 0; justify-content: center; background: none; border: 0; }
   .search span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .search kbd { display: none; }

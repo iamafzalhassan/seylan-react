@@ -55,9 +55,11 @@ These rules cover every `.ts` and `.tsx` file. They change order and spacing onl
 - `src/api`: the in-process bank, its demo data (`seed.ts`) and its TanStack Query hooks. Only this folder saves bank data in `sessionStorage`.
 - `src/ui`: shared building blocks, each with its own CSS Module and story. `src/features`: one folder for each feature. `src/app`: shell, router, menu and providers.
 - `src/features/form`: `Field` lists, `useFields`, `InlineForm` and `FormDialog`. `src/features/flow`: `Flow`, a form with a review step, a result and a receipt. Use these before writing a form by hand.
+- `scripts/preloadShell.ts` adds the page shell to `index.html` at build time, so it downloads with the main script. The `shared` group in `vite.config.ts` joins files used by 30 or more pages. It can change the order of styles, so no style may rely on its file loading after a shared one.
+- `.github/workflows/check.yml` runs every check on GitHub. Update it when `npm run check` changes.
 - `src/styles`: `tokens.css` (colours, spacing, both themes), `base.css` and `fonts.css`. The fonts are npm packages. Never load them from another site, because a slow one leaves the page blank.
 - `public/early.js` runs before the styles and sets the theme. It is a separate file because the live site blocks inline scripts.
-- `lint`: the project's own ESLint rules and their tests. `e2e`: browser tests in Chrome. `scripts/size.js`: the 150 KB limit for the first load.
+- `lint`: the project's own ESLint rules and their tests. `e2e`: browser tests in Chrome. `scripts/size.js`: the limits of 150 KB and 15 files for the first load.
 
 ## Demo and privacy
 
@@ -71,6 +73,7 @@ These rules cover every `.ts` and `.tsx` file. They change order and spacing onl
 
 - The live site is `seylan-ed454.web.app`. Run `npm run build`, then `firebase deploy --only hosting`, and only when asked. It publishes `dist`.
 - The security headers in `firebase.json` block inline scripts and any outside script, style, font or request, so a page can work in development and still break live.
+- After a deploy, an open page still asks for the old files, which are gone. `src/lib/newVersion.ts` spots this and reloads once. Every new dynamic import must end up in `FailurePage` or use it.
 - Old addresses such as `/pages/bills.html` redirect to sign in. Unknown addresses open the app, which shows its own "Page not found".
 - `index.html` carries `og:` tags, which WhatsApp and other apps read to show a link preview. They need full `https://` addresses, so change them if the site moves. The picture is `public/assets/preview.jpg`, 1200 by 630, without the bank's logo.
 
@@ -101,6 +104,7 @@ These rules cover every `.ts` and `.tsx` file. They change order and spacing onl
 
 ## Design
 
+- The logo is a vector traced from the old picture: `Logo` in `src/ui`, and `public/assets/symbol.svg` for the browser tab and the loading screen. They hold the same symbol, so change both together. If an official vector turns up, use that.
 - Font is Geist, with Noto Sans Sinhala and Noto Sans Tamil. Main colours are red `#e31e26` and maroon `#7d0a10`. Gradient cards use `Mesh`.
 - White text on red uses `--red-solid`, not `--red`, which is too light for it in dark mode.
 - Clean, minimal and modern, with frosted glass on floating parts: top bar, menus, dialogs, pickers and messages.
