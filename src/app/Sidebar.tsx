@@ -41,7 +41,7 @@ export function Sidebar({ isOpen, onClose, brandRef }: SidebarProps) {
       <div className={classNames(styles.foot, "small")}>
         <span className="muted">{t("Need help? Call")}</span>
         <br />
-        <a href="tel:+94112008888">011 2 00 88 88</a>
+        <a href="tel:+94110000123">011 000 0123</a>
       </div>
     </aside>
     <button aria-label={t("Close menu")} className={styles.scrim} onClick={onClose} type="button" />

@@ -68,7 +68,7 @@ function check(bank: Bank, { item }: Values): Problems<NameOf<Values>> {
 function StolenNote() {
   const { t } = useTranslation();
 
-  return <Note isWarning>{t("Someone may have your details.")} <TextLink to="/cards/card">{t("Freeze your card")}</TextLink> {t("or call {}.", "011 2 00 88 88")}</Note>;
+  return <Note isWarning>{t("Someone may have your details.")} <TextLink to="/cards/card">{t("Freeze your card")}</TextLink> {t("or call {}.", "011 000 0123")}</Note>;
 }
 
 function ReportList() {

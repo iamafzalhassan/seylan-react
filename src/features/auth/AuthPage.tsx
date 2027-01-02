@@ -16,7 +16,7 @@ import { Mesh } from "@/ui/Mesh";
 
 import styles from "./AuthPage.module.css";
 
-const PHONE = "011 2 00 88 88";
+const PHONE = "011 000 0123";
 
 interface AuthPageProps {
   readonly isHome?: boolean;
@@ -65,7 +65,7 @@ export function CallAdvice({ action, text, title }: CallAdviceProps) {
   return <>
     <h2>{t(title)}</h2>
     <p>{t(text)}</p>
-    <a className={styles.call} href="tel:+94112008888">
+    <a className={styles.call} href="tel:+94110000123">
       <Icon name="phone" />
       {t(action, PHONE)}
     </a>

@@ -23,7 +23,7 @@ export function LostPage() {
     <UnlessBlocked>
       <StackUp>
         <Intro>{t("Not sure it’s gone?")} <TextLink to="/cards/card">{t("Freeze it")}</TextLink> {t("instead, and unfreeze it if it turns up.")}</Intro>
-        <Flow change={(bank, { address, reason }, day) => blockCard(bank, { address, reason }, day)} getAction={() => "Block this card"} getFields={getFields} getResult={(_, { hasStrange }) => ({ text: hasStrange ? "For payments you didn’t make, also call 011 2 00 88 88." : "Your replacement has been requested.", title: "Card blocked" })} getRows={strangeRow} initial={createValues()} needsCode prefix="REQ" warning="Blocking can’t be undone. The card stops working straight away." />
+        <Flow change={(bank, { address, reason }, day) => blockCard(bank, { address, reason }, day)} getAction={() => "Block this card"} getFields={getFields} getResult={(_, { hasStrange }) => ({ text: hasStrange ? "For payments you didn’t make, also call 011 000 0123." : "Your replacement has been requested.", title: "Card blocked" })} getRows={strangeRow} initial={createValues()} needsCode prefix="REQ" warning="Blocking can’t be undone. The card stops working straight away." />
       </StackUp>
     </UnlessBlocked>
   </FeaturePage>;

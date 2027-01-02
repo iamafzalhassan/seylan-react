@@ -35,9 +35,9 @@ export function HelpPage() {
       <Panel>
         <h2>{t("Talk to us")}</h2>
         <List>
-          <ListRow detail="011 2 00 88 88" end={<a className={buttonClass("secondary", "small")} href="tel:+94112008888">{t("Call")}</a>} title={t("Call centre")} />
-          <ListRow detail="info@seylan.lk" end={<a className={buttonClass("secondary", "small")} href="mailto:info@seylan.lk">{t("Email")}</a>} title={t("Email")} />
-          <ListRow detail={t("Seylan Towers, 90 Galle Road, Colombo 3")} title={t("Head office")} />
+          <ListRow detail="011 000 0123" end={<a className={buttonClass("secondary", "small")} href="tel:+94110000123">{t("Call")}</a>} title={t("Call centre")} />
+          <ListRow detail="help@example.com" end={<a className={buttonClass("secondary", "small")} href="mailto:help@example.com">{t("Email")}</a>} title={t("Email")} />
+          <ListRow detail={t("Demo House, 1 Sample Street, Colombo")} title={t("Head office")} />
         </List>
         <ButtonLink size="wide" to="/services/messages">{t("Send a message")}</ButtonLink>
       </Panel>

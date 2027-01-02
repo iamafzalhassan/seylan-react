@@ -122,7 +122,7 @@ function WriteFlow() {
     <Flow again="Write another" change={(bank, { subject, text }, day) => sendMail(bank, { subject, text }, day)} getAction={() => "Send message"} getFields={getFields} getResult={() => ({ text: "This is a demo, so nothing reached the bank. You’ll see your message in the mailbox.", title: "Message sent" })} hasReview={false} initial={INITIAL} />
     <Panel>
       <h2>{t("Other ways to reach us")}</h2>
-      <RowFacts rows={[{ name: "Call centre", value: "011 2 00 88 88" }, { name: "Phone", value: "011 242 15 97" }, { name: "Email", value: "info@seylan.lk" }, { detail: "90 Galle Road, Colombo 3", name: "Head office", value: "Seylan Towers" }]} />
+      <RowFacts rows={[{ name: "Call centre", value: "011 000 0123" }, { name: "Phone", value: "011 000 0124" }, { name: "Email", value: "help@example.com" }, { detail: "1 Sample Street, Colombo", name: "Head office", value: "Demo House" }]} />
     </Panel>
   </Split>;
 }

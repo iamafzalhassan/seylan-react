@@ -67,6 +67,7 @@ These rules cover every `.ts` and `.tsx` file. They change order and spacing onl
 - Keep the "Concept redesign, not affiliated with Seylan Bank PLC" label and the demo notices.
 - Receipts have no watermark. They keep the "Demo receipt, not proof of payment" label and the footer note, and never carry the bank's logo.
 - Sign in, register and recover are filled with made-up details in `readonly` fields, so nobody can type real ones on the public site. Keep them locked.
+- Contact details are made up too: `011 000 0123`, `help@example.com` and "Demo House, 1 Sample Street, Colombo". Never show the bank’s real phone numbers, email or address.
 - Never ask for real bank details or passwords. Rates, fees and rewards are labelled as samples.
 
 ## Hosting

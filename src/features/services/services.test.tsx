@@ -131,6 +131,14 @@ describe("Messages", () => {
 });
 
 describe("Help", () => {
+  it("shows made-up contact details", async () => {
+    await renderApp({ path: "/services/help" });
+
+    expect(await screen.findByRole("link", { name: "Call" })).toHaveAttribute("href", "tel:+94110000123");
+    expect(screen.getByRole("link", { name: "Email" })).toHaveAttribute("href", "mailto:help@example.com");
+    expect(screen.getByText("Demo House, 1 Sample Street, Colombo")).toBeVisible();
+  });
+
   it("answers common questions", async () => {
     await renderApp({ path: "/services/help" });
     expect(await screen.findByText("I’ve lost my card. What now?")).toBeVisible();

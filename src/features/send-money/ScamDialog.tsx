@@ -60,7 +60,7 @@ function StoppedDialog({ onClose }: Pick<ScamDialogProps, "onClose">) {
   const { t } = useTranslation();
 
   return <Dialog description={t("We’ve stopped this payment. No bank or police officer will ever ask you to move money to keep it safe.")} onClose={onClose} title={t("This looks like a scam")}>
-    <Note isWarning>{t("Talk to someone you trust, or call us on")} <a href="tel:+94112008888">011 2 00 88 88</a>.</Note>
+    <Note isWarning>{t("Talk to someone you trust, or call us on")} <a href="tel:+94110000123">011 000 0123</a>.</Note>
     <FormActions align="end"><Button look="primary" onClick={onClose}>{t("Close")}</Button></FormActions>
   </Dialog>;
 }
